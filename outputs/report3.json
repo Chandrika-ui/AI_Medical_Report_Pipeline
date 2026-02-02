@@ -1,0 +1,11 @@
+{
+    "patient_info": {
+        "name": "John Doe",
+        "age": "30",
+        "gender": "Male",
+        "report_type": "Blood Test",
+        "lab_name": "XYZ Labs",
+        "date": "Unknown"
+    },
+    "tests": []
+}

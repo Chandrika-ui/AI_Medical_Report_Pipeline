@@ -1,0 +1,17 @@
+Patient Summary
+----------------------
+Name        : John Doe
+Age         : 30
+Gender      : Male
+Report Type : Blood Test
+Lab Name    : XYZ Labs
+Report Date : Unknown
+Health Grade: Excellent
+
+Test Results
+----------------------
+
+
+Report Summary
+----------------------
+John Doe's blood report looks healthy. All parameters are within the normal range. Overall condition is excellent.

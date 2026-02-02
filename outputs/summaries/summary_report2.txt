@@ -1,0 +1,17 @@
+Patient Summary
+----------------------
+Name        : Priya Sharma
+Age         : 28
+Gender      : Female
+Report Type : Blood Test
+Lab Name    : HealthCheck Diagnostics
+Report Date : Unknown
+Health Grade: Excellent
+
+Test Results
+----------------------
+
+
+Report Summary
+----------------------
+Priya Sharma's blood report looks healthy. All parameters are within the normal range. Overall condition is excellent.

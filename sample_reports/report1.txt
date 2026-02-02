@@ -1,0 +1,14 @@
+Patient Name: Ramesh Kumar
+Age: 45
+Gender: Male
+
+Report Type: Blood Test
+Lab Name: ABC Diagnostics
+Date: 12-01-2026
+
+Test Name        Value   Unit      Normal Range
+Hemoglobin       10.2    g/dL      13-17
+Blood Sugar      160     mg/dL     70-110
+WBC Count        13.0    x10³/µL   4-11
+Platelet Count   200     x10³/µL   150-400
+Cholesterol LDL  160     mg/dL     0-100

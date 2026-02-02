@@ -1,0 +1,16 @@
+[
+    {
+        "test_name": "Hemoglobin",
+        "value": "10.2",
+        "unit": "g/dL",
+        "normal_range": "13-17",
+        "status": "LOW"
+    },
+    {
+        "test_name": "Blood Sugar",
+        "value": "160",
+        "unit": "mg/dL",
+        "normal_range": "70-110",
+        "status": "HIGH"
+    }
+]

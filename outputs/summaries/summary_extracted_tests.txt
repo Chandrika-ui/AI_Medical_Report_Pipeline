@@ -1,0 +1,4 @@
+Report Summary: extracted_tests.txt
+
+Hemoglobin: 10.2 g/dL (LOW) — Normal: 13-17
+Blood Sugar: 160 mg/dL (HIGH) — Normal: 70-110

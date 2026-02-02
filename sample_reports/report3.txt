@@ -1,0 +1,14 @@
+Patient Name: John Doe
+Age: 30
+Gender: Male
+
+Report Type: Blood Test
+Lab Name: XYZ Labs
+Date: 01-02-2026
+
+Test Name        Value   Unit      Normal Range
+Hemoglobin       15.2    g/dL      13-17
+WBC Count        12.0    x10³/µL   4-11
+Platelet Count   250     x10³/µL   150-400
+Fasting Blood Sugar 95    mg/dL     70-100
+Cholesterol Total 180    mg/dL     0-200

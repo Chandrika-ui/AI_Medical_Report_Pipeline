@@ -1,0 +1,11 @@
+{
+    "patient_info": {
+        "name": "Ramesh Kumar",
+        "age": "45",
+        "gender": "Male",
+        "report_type": "Blood Test",
+        "lab_name": "ABC Diagnostics",
+        "date": "Unknown"
+    },
+    "tests": []
+}

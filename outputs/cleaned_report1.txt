@@ -1,0 +1,9 @@
+Patient Name: Ramesh Kumar
+Age:    45
+Gender: Male
+Report Type:   Blood Test
+Lab Name:   ABC Diagnostics
+Date:   12-01-2026
+Test Name        Value   Unit   Normal Range
+Hemoglobin       10.2    g/dL   13-17
+Blood Sugar      160     mg/dL  70-110

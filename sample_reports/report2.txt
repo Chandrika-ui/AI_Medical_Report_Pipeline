@@ -1,0 +1,14 @@
+Patient Name: Priya Sharma
+Age: 28
+Gender: Female
+
+Report Type: Blood Test
+Lab Name: HealthCheck Diagnostics
+Date: 15-01-2026
+
+Test Name        Value   Unit      Normal Range
+Hemoglobin       11.0    g/dL      12-15
+WBC Count        7.5     x10³/µL   4-11
+Platelet Count   350     x10³/µL   150-400
+Fasting Blood Sugar 110   mg/dL     70-100
+Vitamin D        18      ng/mL     20-50
